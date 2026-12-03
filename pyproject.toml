@@ -29,8 +29,9 @@ build-backend = "uv_build"
 [tool.pylint."messages control"]
 disable = [
     "too-many-arguments",
+    "too-many-instance-attributes",
+    "too-many-locals",
     "too-many-positional-arguments",
-    "too-many-locals"
 ]
 
 [tool.mypy] 

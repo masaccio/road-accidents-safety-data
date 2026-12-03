@@ -1,0 +1,10 @@
+AABBGGRR
+arctan
+cand
+chunksize
+dayfirst
+mergesort
+Placemark
+pyproject
+rcfile
+vtypes

@@ -12,3 +12,10 @@ wheels/
 # Local files
 data/
 *.kml
+
+# macOS
+.DS_Store
+.*.icloud
+
+# vim
+.*.swp

@@ -522,8 +522,8 @@ def main() -> None:
     parser.add_argument(
         "--data-dir",
         type=Path,
-        default=Path("stats19_data"),
-        help="Directory for cached STATS19 CSV files (default: ./stats19_data).",
+        default=Path("data"),
+        help="Directory for cached STATS19 CSV files (default: ./data).",
     )
     parser.add_argument(
         "--kml",

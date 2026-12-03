@@ -60,7 +60,8 @@ uv run stats19 --center "51.503368, -0.127721" --distance 150
 Or using `python3 -m`:
 
 ```bash
-uv run python3 -m road_accidents_safety_data --center "51.503368, -0.127721" --distance 150
+uv run python3 -m road_accidents_safety_data \
+  --center "51.503368, -0.127721" --distance 150
 ```
 
 ### Command-Line Options
